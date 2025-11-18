@@ -1,0 +1,50 @@
+{
+    "main2": "index.html",
+    "preload": "index.js",
+    "logo": "logo.png",
+    "features": [
+        {
+            "code": "json-help",
+            "explain": "格式化-帮助",
+            "cmds": [
+                "格式化-帮助"
+            ]
+        },
+        {
+            "code": "json-format",
+            "explain": "JSON 格式化并复制到剪切板",
+            "cmds": [
+                {
+                    "type": "regex",
+                    "label": "JSON 格式化",
+                    "match": "/^\\{[\\d\\D]+\\}$/",
+                    "minLength": 4
+                },
+                {
+                    "type": "regex",
+                    "label": "JSON 格式化 varr",
+                    "match": "/^\\[[\\d\\D]+\\]$/",
+                    "minLength": 4
+                }
+            ]
+        },
+        {
+            "code": "json-compress",
+            "explain": "JSON 压缩并复制到剪切板",
+            "cmds": [
+                {
+                    "type": "regex",
+                    "label": "JSON 压缩",
+                    "match": "/^\\{[\\d\\D]+\\}$/",
+                    "minLength": 4
+                },
+                {
+                    "type": "regex",
+                    "label": "JSON 压缩 arr",
+                    "match": "/^\\[[\\d\\D]+\\]$/",
+                    "minLength": 4
+                }
+            ]
+        }
+    ]
+}
