@@ -1,5 +1,8 @@
 {
-    "main2": "index.html",
+    "name": "JSON 格式化",
+    "title": "JSON 格式化插件",
+    "description": "JSON 格式化",
+    "version": "26.1.24",
     "preload": "index.js",
     "logo": "logo.png",
     "features": [
